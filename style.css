@@ -1,0 +1,593 @@
+
+.success {
+    font-size: 24px;
+    color: lightgreen;
+    margin-top: 20px;
+
+    animation: popup 0.8s ease;
+}
+
+
+@keyframes popup {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+
+   
+    background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') no-repeat center center/cover;
+
+   
+    background-blend-mode: overlay;
+    background-color: rgba(61, 36, 36, 0.5);
+
+    color: white;
+}
+input {
+    width: 85%;
+    padding: 12px;
+    margin: 18px 0;   
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+form {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    margin: 40px auto;
+    width: 320px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+
+    
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.5);
+}
+/* Login Link Style */
+.login-link {
+    margin-top: 20px;
+    font-size: 16px;
+    color: white;
+}
+
+/* Link Animation */
+.login-link a {
+    color: yellow;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Login Page Background */
+.login-bg {
+    background-image: url('images/bg-login.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Hover Effect */
+.login-link a:hover {
+    color: #00ffcc;
+    transform: scale(1.2);
+}
+/* Login Success Big Animation */
+.login-success {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Ultimate Animation */
+@keyframes ultimateEffect {
+    0% {
+        transform: scale(1);
+        color: #00ff99;
+        text-shadow: 0 0 10px #00ff99;
+    }
+    50% {
+        transform: scale(1.3);
+        color: #00ccff;
+        text-shadow: 0 0 20px #00ccff;
+    }
+    100% {
+        transform: scale(1);
+        color: #00ff99;
+        text-shadow: 0 0 10px #00ff99;
+    }
+}
+/* Smooth Zoom Animation */
+@keyframes zoomInOut {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Smooth Bounce Animation */
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+    25% {
+        transform: translateY(-10px);
+    }
+    50% {
+        transform: translateY(0);
+    }
+    75% {
+        transform: translateY(-5px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Continuous Animation */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+}
+
+/* Home Page */
+.home {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    /* New Background */
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+}
+
+/* Buttons container */
+.home-btns {
+    margin-top: 30px;
+}
+
+/* Home Buttons */
+.home button {
+    margin: 15px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+
+    /* Gradient Background */
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+
+    /* TEXT COLOR CHANGE */
+    color: #ffff00;   /* Yellow text */
+
+    transition: all 0.4s ease;
+}
+
+/* Hover Animation */
+.home button:hover {
+    transform: scale(1.15) rotate(2deg);
+
+    /* Background change */
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+
+    /* TEXT COLOR CHANGE ON HOVER */
+    color: #ffffff;   /* White text */
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+.center-box {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/* Center everything */
+.dashboard-box {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical center */
+    align-items: center;       /* horizontal center */
+    text-align: center;
+}
+/* Animation for Login Successful */
+.login-success {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00ffcc;
+
+    animation: pulse 1.5s infinite;
+}
+
+/* Keyframes */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        color: #00ffcc;
+    }
+    50% {
+        transform: scale(1.2);
+        color: #00ff00;
+    }
+    100% {
+        transform: scale(1);
+        color: #00ffcc;
+    }
+}
+/* Login Successful */
+.login-success {
+    margin: 0;
+    font-size: 28px;
+}
+
+/* Welcome text */
+.welcome-text {
+    margin: 5px 0 15px 0;   /* lowgap */
+    font-size: 18px;
+}
+/* Logout Button */
+.logout-btn {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 2px solid #4facfe;
+    border-radius: 25px;
+    background: transparent;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+.company-btn:hover {
+    background: #4facfe;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Dashboard Page Background */
+.dashboard-bg {
+    background-image: url('images/bg-dashboard5.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: linear-gradient(to right, orange, pink);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px white;
+}
+/* Center box */
+.main-box {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.9);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Buttons */
+.company-btn {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border: 2px solid #4facfe;
+    border-radius: 25px;
+    background: transparent;
+    color: #4facfe;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hover */
+.company-btn:hover {
+    background: #4facfe;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+
+/* Hover Animation */
+.logout-btn:hover {
+    transform: scale(1.15);
+
+    /* Color Change */
+    background: linear-gradient(45deg, #1fd1f9, #b621fe);
+
+    box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+/* Register Link Text */
+.register-link {
+    margin-top: 15px;
+    font-size: 15px;
+    color: white;
+}
+
+/* Link Style */
+.register-link a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover Animation */
+.register-link a:hover {
+    color: #00ffcc;
+    transform: scale(1.2);
+}
+table {
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #0072ff;
+    color: white;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Container */
+.users-container {
+    height: 100vh;
+    display: flex;
+    justify-content: flex-end;   /* right side */
+    align-items: center;
+    padding-right: 50px;
+}
+
+/* Box size low*/
+.users-box {
+    width: 350px;  
+    padding: 15px;
+}
+
+/* Center container */
+.users-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;   
+    align-items: center;
+}
+
+/* Box bigger */
+.users-box {
+    background: rgba(255,255,255,0.95);
+    padding: 25px;
+    border-radius: 10px;
+    width: 600px;   
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.884);
+    text-align: center;
+}
+
+/* Heading style */
+.users-title {
+    color: #fff;                /* white text */
+    font-size: 28px;          
+    margin-bottom: 15px;
+    text-align: center;
+
+    /* glow effect 🔥 */
+    text-shadow: 0 0 10px rgba(0,0,0,0.7),
+                 0 0 20px rgba(0,0,0,0.5);
+
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+/* Header */
+th {
+    background: #0072ff;
+    color: rgb(255, 255, 255);
+}
+
+/* Data text visible */
+td {
+    color: rgb(0, 0, 0);   
+    background: rgb(255, 251, 251);
+}
+
+/* Common */
+td, th {
+    padding: 10px;
+    border: 1px solid #fcefef;
+}
+
+.view-users-btn {
+    position: fixed;   /* 🔥 main */
+    bottom: 20px;
+    right: 20px;
+
+    background: #0072ff;
+    color: white;
+    padding: 8px 14px;
+    font-size: 12px;
+    border-radius: 20px;
+    text-decoration: none;
+
+    z-index: 999;   /* 🔥 important */
+}
+/* Users Page Background */
+.users-page {
+    background: url('images/users_bg1.jpg') no-repeat center center/cover;
+}
+
+.search-box {      /* search box */
+    width: 60%;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+
+    background: rgba(255,255,255,0.8);
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.search-box:focus {
+    width: 70%;
+    background: white;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+
+
+
+
+/* Back Button */
+.back-btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    color: white;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    transform: scale(1.1);
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+}
+
+.go-back-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background: #0072ff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.go-back-btn:hover {
+    background: #0056cc;
+    transform: scale(1.05);
+}
+
+
+.view-companies-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;   /* 🔥 left side */
+
+    background: #d43b14;
+    color: white;
+    padding: 8px 14px;
+    font-size: 12px;
+    border-radius: 20px;
+    text-decoration: none;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.view-companies-btn:hover {
+    background: #401e7e;
+    transform: scale(1.1);
+}
+
+/* Companies Page Background */
+.companies-page {
+    background: url('images/company_bg1.jpg') no-repeat center center/cover;
+}
+
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px; /* round shape */
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    color: rgb(22, 21, 21);
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+    background: linear-gradient(45deg, #43e97b, #38f9d7);
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+
+/* Apply button */
+.apply-btn {
+    margin-top: 10px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+
+    background: linear-gradient(to right, orange, pink);
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
